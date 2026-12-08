@@ -1,0 +1,46 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #1a1a2e;
+  color: #eee;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+#app {
+  text-align: center;
+}
+
+h1 {
+  margin: 0.5rem 0;
+  font-weight: 600;
+}
+
+p {
+  margin: 0.25rem 0 1rem;
+  opacity: 0.8;
+}
+
+kbd {
+  background: #333;
+  padding: 0.15em 0.4em;
+  border-radius: 4px;
+  font-family: monospace;
+}
+
+canvas {
+  border: 2px solid #4a4a6a;
+  border-radius: 8px;
+  background: #16213e;
+  display: block;
+  margin: 0 auto;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+#score {
+  margin-top: 0.75rem;
+  font-size: 1.25rem;
+  font-weight: 500;
+}
